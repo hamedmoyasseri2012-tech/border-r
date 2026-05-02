@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>starter-project</title>
+  </head>
+
+  <body
+    class="bg-background-100 h-screen justify-center items-center text-center p-12 gap-4 px-96"
+  >
+    <main
+      class="bg-background-200 justify-center items-center text-center rounded-2xl gap-6 p-20 pb-2"
+    >
+      <h1 class="text-4xl p-4 text-text-100 pb-2">Border Radius Preview</h1>
+      <p class="text-[#94a3b8] pb-8">
+        Adjust the slider to see the border radius in action
+      </p>
+      <section
+        class="bg-background-400 flex border rounded-2xl justify-center items-center gap-8 p-20 pt-8"
+      >
+        <div id="box" class="border p-20 bg-background-300 gap-4"></div>
+      </section>
+      <div class="flex flex-col gap-2 p-2">
+        <label class="text-text-100 flex flex-row justify-between" for=""
+          >Border Radius
+          <span id="radius" class="text-text-200">0px</span>
+        </label>
+        <input
+          id="range"
+          class="bg-text-300 w-full"
+          type="range"
+          min="0"
+          max="100"
+          value="0"
+        />
+      </div>
+
+      <div>
+        <p class="text-text-100 text-start p-5">Css Code</p>
+      </div>
+      <div
+        class="flex justify-between items-center border rounded-2xl p-3 bg-background-400"
+      >
+        <code id="Css" class="text-background-300">border-radius: 0px;</code>
+        <button
+          id="btn"
+          class="border bg-background-300 p-2 rounded-2xl text-text-300"
+        >
+          copy
+        </button>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
